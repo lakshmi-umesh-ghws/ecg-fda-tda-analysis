@@ -47,3 +47,17 @@ po/*~
 
 # RStudio Connect folder
 rsconnect/
+
+# Large ECG data files - not uploaded to GitHub
+data/raw/
+data/processed/
+data/large/
+
+# Large R data files
+*.rds
+*.RDS
+
+# System files
+.DS_Store
+Thumbs.db
+*.log
